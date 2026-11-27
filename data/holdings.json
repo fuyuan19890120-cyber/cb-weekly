@@ -3978,5 +3978,197 @@
     "conv_value": 101.85
    }
   ]
+ },
+ {
+  "date": "2026-11-27",
+  "center": 65.17,
+  "center_pct3y": 99.5,
+  "light": "red",
+  "week_return": 0.01903,
+  "turnover": 0.15,
+  "cum_nav": 0.95166,
+  "missing": [],
+  "holdings": [
+   {
+    "code": "123107",
+    "name": "温氏转债",
+    "price": 108.62,
+    "prem": 5.3,
+    "dl": 114.0,
+    "rating": "AAA",
+    "conv_value": 103.11
+   },
+   {
+    "code": "113056",
+    "name": "重银转债",
+    "price": 118.53,
+    "prem": 0.6,
+    "dl": 119.2,
+    "rating": "AAA",
+    "conv_value": 117.79
+   },
+   {
+    "code": "127040",
+    "name": "国泰转债",
+    "price": 111.78,
+    "prem": 8.2,
+    "dl": 119.9,
+    "rating": "AA+",
+    "conv_value": 103.36
+   },
+   {
+    "code": "127045",
+    "name": "牧原转债",
+    "price": 111.0,
+    "prem": 12.0,
+    "dl": 123.0,
+    "rating": "AAA",
+    "conv_value": 99.15
+   },
+   {
+    "code": "113631",
+    "name": "皖天转债",
+    "price": 122.77,
+    "prem": 6.9,
+    "dl": 129.7,
+    "rating": "AA+",
+    "conv_value": 114.86
+   },
+   {
+    "code": "127110",
+    "name": "广核转债",
+    "price": 129.38,
+    "prem": 0.7,
+    "dl": 130.1,
+    "rating": "AAA",
+    "conv_value": 128.49
+   },
+   {
+    "code": "127056",
+    "name": "中特转债",
+    "price": 112.18,
+    "prem": 20.4,
+    "dl": 132.6,
+    "rating": "AAA",
+    "conv_value": 93.13
+   },
+   {
+    "code": "113058",
+    "name": "友发转债",
+    "price": 116.0,
+    "prem": 18.4,
+    "dl": 134.4,
+    "rating": "AA",
+    "conv_value": 97.99
+   },
+   {
+    "code": "111000",
+    "name": "起帆转债",
+    "price": 123.17,
+    "prem": 12.3,
+    "dl": 135.5,
+    "rating": "AA-",
+    "conv_value": 109.66
+   },
+   {
+    "code": "113051",
+    "name": "节能转债",
+    "price": 110.73,
+    "prem": 26.8,
+    "dl": 137.5,
+    "rating": "AAA",
+    "conv_value": 87.35
+   },
+   {
+    "code": "113691",
+    "name": "和邦转债",
+    "price": 115.83,
+    "prem": 21.9,
+    "dl": 137.8,
+    "rating": "AA",
+    "conv_value": 95.0
+   },
+   {
+    "code": "113681",
+    "name": "镇洋转债",
+    "price": 133.61,
+    "prem": 4.7,
+    "dl": 138.3,
+    "rating": "AA-",
+    "conv_value": 127.58
+   },
+   {
+    "code": "127031",
+    "name": "洋丰转债",
+    "price": 113.0,
+    "prem": 26.6,
+    "dl": 139.6,
+    "rating": "AA",
+    "conv_value": 89.28
+   },
+   {
+    "code": "113054",
+    "name": "绿动转债",
+    "price": 116.68,
+    "prem": 24.3,
+    "dl": 141.0,
+    "rating": "AA+",
+    "conv_value": 93.89
+   },
+   {
+    "code": "127050",
+    "name": "麒麟转债",
+    "price": 120.0,
+    "prem": 22.0,
+    "dl": 142.0,
+    "rating": "AA",
+    "conv_value": 98.35
+   },
+   {
+    "code": "127034",
+    "name": "绿茵转债",
+    "price": 113.71,
+    "prem": 29.0,
+    "dl": 142.7,
+    "rating": "AA-",
+    "conv_value": 88.12
+   },
+   {
+    "code": "127084",
+    "name": "柳工转2",
+    "price": 130.2,
+    "prem": 15.2,
+    "dl": 145.4,
+    "rating": "AAA",
+    "conv_value": 112.99
+   },
+   {
+    "code": "123150",
+    "name": "九强转债",
+    "price": 125.89,
+    "prem": 21.1,
+    "dl": 147.0,
+    "rating": "AA-",
+    "conv_value": 103.93
+   },
+   {
+    "code": "123109",
+    "name": "昌红转债",
+    "price": 120.8,
+    "prem": 29.4,
+    "dl": 150.2,
+    "rating": "AA-",
+    "conv_value": 93.36
+   },
+   {
+    "code": "123104",
+    "name": "卫宁转债",
+    "price": 119.74,
+    "prem": 30.7,
+    "dl": 150.5,
+    "rating": "AA",
+    "conv_value": 91.6
+   }
+  ]
  }
 ]
